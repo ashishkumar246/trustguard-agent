@@ -1,0 +1,36 @@
+{
+  "agents": {
+    "weather-api": {
+      "onchain_identity": true,
+      "age_months": 24,
+      "successful_interactions": 320,
+      "failed_interactions": 12,
+      "reputation_rating": 4.8,
+      "attestations": 5,
+      "decentralization_level": "high",
+      "risk_flags": 0
+    },
+
+    "ai-text-agent": {
+      "onchain_identity": false,
+      "age_months": 8,
+      "successful_interactions": 120,
+      "failed_interactions": 20,
+      "reputation_rating": 3.6,
+      "attestations": 2,
+      "decentralization_level": "medium",
+      "risk_flags": 1
+    },
+
+    "unknown-bot": {
+      "onchain_identity": false,
+      "age_months": 2,
+      "successful_interactions": 30,
+      "failed_interactions": 18,
+      "reputation_rating": 2.1,
+      "attestations": 0,
+      "decentralization_level": "low",
+      "risk_flags": 3
+    }
+  }
+}

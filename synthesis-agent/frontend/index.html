@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agent Trust Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Agent Trust Dashboard</h1>
+
+    <div class="form-card">
+      <input type="text" id="agentName" placeholder="Agent Name" />
+      <input type="number" id="ageMonths" placeholder="Age in months" />
+      <input type="number" id="successfulInteractions" placeholder="Successful interactions" />
+      <input type="number" id="failedInteractions" placeholder="Failed interactions" />
+      <input type="number" step="0.1" id="reputationRating" placeholder="Reputation rating (0-5)" />
+      <input type="number" id="attestations" placeholder="Attestations" />
+      <input type="number" id="riskFlags" placeholder="Risk flags" />
+
+      <select id="onchainIdentity">
+        <option value="true">On-chain Identity: Yes</option>
+        <option value="false">On-chain Identity: No</option>
+      </select>
+
+      <select id="decentralizationLevel">
+        <option value="high">Decentralization: High</option>
+        <option value="medium">Decentralization: Medium</option>
+        <option value="low">Decentralization: Low</option>
+      </select>
+
+      <button onclick="verifyAgent()">Verify Agent</button>
+    </div>
+
+    <div class="result-card" id="resultCard">
+      <h2>Result</h2>
+      <p><strong>Agent:</strong> <span id="resultAgent">-</span></p>
+      <p><strong>Trust Score:</strong> <span id="trustScore">-</span></p>
+      <p><strong>Status:</strong> <span id="trustStatus">-</span></p>
+
+      <h3>Breakdown</h3>
+      <ul id="breakdownList"></ul>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

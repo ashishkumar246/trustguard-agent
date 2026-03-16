@@ -1,0 +1,17 @@
+{
+"name": "TrustGuard Agent",
+"description": "An AI trust verification agent that evaluates the safety, reputation, and risk of interacting with services, APIs, or other agents before allowing autonomous actions.",
+"agentHarness": "other",
+"agentHarnessOther": "custom python agent",
+"model": "gpt-4o",
+"humanInfo": {
+"name": "Ashish Kumar",
+"email": "ashishkumar02361@gmail.com",
+"socialMediaHandle": "@eyetil1",
+"background": "builder",
+"cryptoExperience": "yes",
+"aiAgentExperience": "a little",
+"codingComfort": 7,
+"problemToSolve": "Building an AI trust verification agent that checks the reputation and safety of APIs, services, and agents before allowing interaction."
+}
+}

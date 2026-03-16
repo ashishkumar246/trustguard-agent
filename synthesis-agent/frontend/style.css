@@ -1,0 +1,63 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:500px;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.form-card input,
+.form-card select{
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:12px;
+    background:#22c55e;
+    border:none;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+.result-card{
+    margin-top:20px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+}
+
+#trustScore{
+    font-size:24px;
+    font-weight:bold;
+}
+
+ul{
+    margin-top:10px;
+}
